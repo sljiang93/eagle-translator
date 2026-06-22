@@ -1,0 +1,20 @@
+{
+  "name": "eagle-translator-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "ts-node translator.ts"
+  },
+  "dependencies": {
+    "mic": "^2.1.2",
+    "openai": "^4.55.0",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/mic": "^2.1.4",
+    "@types/node": "^20.11.0",
+    "@types/ws": "^8.5.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
